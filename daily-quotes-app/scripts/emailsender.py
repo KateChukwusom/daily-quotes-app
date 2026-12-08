@@ -4,7 +4,6 @@ fetch user and quote into from our local database, record what happens, format e
 """
 import os
 import smtplib
-import sqlite3
 import logging
 from email.utils import formataddr 
 from email.mime.text import MIMEText
